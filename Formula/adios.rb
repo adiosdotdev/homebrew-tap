@@ -5,21 +5,21 @@ class Adios < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.12/adios_v1.1.12_darwin_arm64.tar.gz"
-      sha256 "a81252071c1aace1bec601bee1718721eb63db9551f058928dc73f6765410493"
+      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.13/adios_v1.1.13_darwin_arm64.tar.gz"
+      sha256 "46013d13d050df7fd2650339cd5a21a97a09461a790a45226c0790c44b7d3979"
     else
-      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.12/adios_v1.1.12_darwin_amd64.tar.gz"
-      sha256 "07333fd2f7f4f8c56110f29010c85e58be6976c0d35db41bba9404eaa8805dab"
+      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.13/adios_v1.1.13_darwin_amd64.tar.gz"
+      sha256 "324f1fee05bb42823981d90a8d6dc9518eb006b04bf95a9ee0ae29c4aa7190b2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.12/adios_v1.1.12_linux_arm64.tar.gz"
-      sha256 "199ceecf564046f94182376ef54191f8aa9bef09d8812ecdd3cef943f4e10e99"
+      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.13/adios_v1.1.13_linux_arm64.tar.gz"
+      sha256 "930be681a94c3a93292de19a810e18e2686eae37c47a0004ee60c3afff0fbeab"
     else
-      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.12/adios_v1.1.12_linux_amd64.tar.gz"
-      sha256 "df11520aefa24190295473b89e640ae3a7c72d31837906a63bc6881499952373"
+      url "https://github.com/adiosdotdev/cli/releases/download/v1.1.13/adios_v1.1.13_linux_amd64.tar.gz"
+      sha256 "f5fa21e7bef1dd353b63f4db7beafe2f97f9961cde4178b99b03c28e91ffeb80"
     end
   end
 
